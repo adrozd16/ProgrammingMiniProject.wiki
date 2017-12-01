@@ -23,6 +23,9 @@
 Client app based on **TODO(Qt?, wxWidgets?, WinApi?)** gui framework.
 
 # Visual Concept 
+
+![](https://raw.githubusercontent.com/adrozd16/ProgrammingMiniProject/master/Mini%20project%20window-01.jpg)
+
 Top menu:
 
 * File:
