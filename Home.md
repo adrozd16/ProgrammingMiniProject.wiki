@@ -62,10 +62,12 @@ Team consist of 6 people so the work would be best divided into 3 groups:
 
 * person 1
 * person 2
+
 **Group 2:**
 
 * person 3
 * person 4
+
 **Group 3:**
 
 * person 5
