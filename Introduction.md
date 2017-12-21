@@ -1,1 +1,1 @@
-Hi peeeps
+The purpose of this project is to develop a client-server software, using a C++ language in order to gain valuable experience for programming exam. Taking into consideration all of the mini-project requirements, we decided to create a multichat with the ability to connect a client to the server, and opposite. In order to develop and document our work, there were some tools used, which we present in following documentation (Wiki).
